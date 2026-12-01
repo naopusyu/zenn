@@ -10,7 +10,7 @@
   "license": "ISC",
   "description": "",
   "dependencies": {
-    "zenn-cli": "^0.5.15"
+    "zenn-cli": "^0.5.18"
   },
   "devDependencies": {
     "textlint": "^15.5.0",
