@@ -10,7 +10,7 @@ published_at: "2024-12-06 08:45"
 publication_name: "kaonavi"
 ---
 
-この記事は [カオナビ Advent Calendar 2024](https://qiita.com/advent-calendar/2024/kaonavi) シリーズ2 6日目の記事です。
+この記事は [株式会社カオナビ Advent Calendar 2024](https://qiita.com/advent-calendar/2024/kaonavi) シリーズ2 6日目の記事です。
 
 ## はじめに
 
